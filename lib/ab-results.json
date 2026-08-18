@@ -1,0 +1,256 @@
+{
+  "generatedAt": "2026-08-18T16:24:23.610Z",
+  "source": "data/ab_data-d17ca1.xlsx",
+  "dataQuality": {
+    "rawRecords": 294478,
+    "cleanRecords": 290584,
+    "recordsRemoved": 3894,
+    "duplicateUsers": 1,
+    "mismatches": 3893,
+    "retention": 0.9867766013080773
+  },
+  "totals": {
+    "totalUsers": 290584,
+    "controlUsers": 145274,
+    "treatmentUsers": 145310,
+    "controlConversions": 17489,
+    "treatmentConversions": 17264
+  },
+  "conversion": {
+    "controlRate": 0.1203863045004612,
+    "treatmentRate": 0.11880806551510564,
+    "difference": -0.0015782389853555567,
+    "differencePct": -0.15782389853555567
+  },
+  "stats": {
+    "alpha": 0.05,
+    "welch": {
+      "tStat": -1.3109271488301917,
+      "df": 290571.7142957336,
+      "pValue": 0.18988250583845456
+    },
+    "zTest": {
+      "zStat": -1.3109241984234394,
+      "pValue": 0.18988350273233578,
+      "pooledRate": 0.11959708724499628
+    },
+    "ci95": {
+      "low": -0.003937903604443846,
+      "high": 0.0007814256337327326
+    },
+    "significant": false
+  },
+  "dateRange": {
+    "start": "2017-01-02",
+    "end": "2017-01-24"
+  },
+  "daily": [
+    {
+      "date": "2017-01-02",
+      "controlUsers": 2859,
+      "treatmentUsers": 2853,
+      "controlConv": 359,
+      "treatmentConv": 342,
+      "controlRate": 0.12556838055264077,
+      "treatmentRate": 0.11987381703470032
+    },
+    {
+      "date": "2017-01-03",
+      "controlUsers": 6590,
+      "treatmentUsers": 6618,
+      "controlConv": 750,
+      "treatmentConv": 753,
+      "controlRate": 0.11380880121396054,
+      "treatmentRate": 0.11378059836808703
+    },
+    {
+      "date": "2017-01-04",
+      "controlUsers": 6578,
+      "treatmentUsers": 6541,
+      "controlConv": 802,
+      "treatmentConv": 763,
+      "controlRate": 0.12192155670416539,
+      "treatmentRate": 0.11664883045405901
+    },
+    {
+      "date": "2017-01-05",
+      "controlUsers": 6427,
+      "treatmentUsers": 6505,
+      "controlConv": 792,
+      "treatmentConv": 748,
+      "controlRate": 0.12323012291893574,
+      "treatmentRate": 0.11498847040737895
+    },
+    {
+      "date": "2017-01-06",
+      "controlUsers": 6606,
+      "treatmentUsers": 6747,
+      "controlConv": 762,
+      "treatmentConv": 833,
+      "controlRate": 0.11534968210717529,
+      "treatmentRate": 0.1234622795316437
+    },
+    {
+      "date": "2017-01-07",
+      "controlUsers": 6604,
+      "treatmentUsers": 6609,
+      "controlConv": 799,
+      "treatmentConv": 768,
+      "controlRate": 0.12098728043609934,
+      "treatmentRate": 0.11620517476168861
+    },
+    {
+      "date": "2017-01-08",
+      "controlUsers": 6687,
+      "treatmentUsers": 6700,
+      "controlConv": 795,
+      "treatmentConv": 809,
+      "controlRate": 0.11888739344997756,
+      "treatmentRate": 0.12074626865671642
+    },
+    {
+      "date": "2017-01-09",
+      "controlUsers": 6628,
+      "treatmentUsers": 6615,
+      "controlConv": 793,
+      "treatmentConv": 781,
+      "controlRate": 0.1196439348219674,
+      "treatmentRate": 0.1180650037792895
+    },
+    {
+      "date": "2017-01-10",
+      "controlUsers": 6654,
+      "treatmentUsers": 6696,
+      "controlConv": 751,
+      "treatmentConv": 846,
+      "controlRate": 0.11286444244063722,
+      "treatmentRate": 0.12634408602150538
+    },
+    {
+      "date": "2017-01-11",
+      "controlUsers": 6688,
+      "treatmentUsers": 6673,
+      "controlConv": 795,
+      "treatmentConv": 768,
+      "controlRate": 0.11886961722488039,
+      "treatmentRate": 0.11509066386932414
+    },
+    {
+      "date": "2017-01-12",
+      "controlUsers": 6522,
+      "treatmentUsers": 6637,
+      "controlConv": 796,
+      "treatmentConv": 812,
+      "controlRate": 0.12204845139527752,
+      "treatmentRate": 0.12234443272562905
+    },
+    {
+      "date": "2017-01-13",
+      "controlUsers": 6552,
+      "treatmentUsers": 6508,
+      "controlConv": 766,
+      "treatmentConv": 724,
+      "controlRate": 0.11691086691086691,
+      "treatmentRate": 0.11124769514443761
+    },
+    {
+      "date": "2017-01-14",
+      "controlUsers": 6548,
+      "treatmentUsers": 6599,
+      "controlConv": 830,
+      "treatmentConv": 787,
+      "controlRate": 0.12675626145387905,
+      "treatmentRate": 0.11926049401424459
+    },
+    {
+      "date": "2017-01-15",
+      "controlUsers": 6714,
+      "treatmentUsers": 6549,
+      "controlConv": 809,
+      "treatmentConv": 743,
+      "controlRate": 0.1204944891271969,
+      "treatmentRate": 0.1134524354863338
+    },
+    {
+      "date": "2017-01-16",
+      "controlUsers": 6591,
+      "treatmentUsers": 6545,
+      "controlConv": 803,
+      "treatmentConv": 780,
+      "controlRate": 0.12183280230617509,
+      "treatmentRate": 0.11917494270435447
+    },
+    {
+      "date": "2017-01-17",
+      "controlUsers": 6617,
+      "treatmentUsers": 6538,
+      "controlConv": 813,
+      "treatmentConv": 832,
+      "controlRate": 0.12286534683391265,
+      "treatmentRate": 0.1272560416029367
+    },
+    {
+      "date": "2017-01-18",
+      "controlUsers": 6482,
+      "treatmentUsers": 6603,
+      "controlConv": 809,
+      "treatmentConv": 824,
+      "controlRate": 0.1248071582844801,
+      "treatmentRate": 0.12479176132061184
+    },
+    {
+      "date": "2017-01-19",
+      "controlUsers": 6578,
+      "treatmentUsers": 6552,
+      "controlConv": 789,
+      "treatmentConv": 768,
+      "controlRate": 0.11994527211918517,
+      "treatmentRate": 0.11721611721611722
+    },
+    {
+      "date": "2017-01-20",
+      "controlUsers": 6534,
+      "treatmentUsers": 6679,
+      "controlConv": 753,
+      "treatmentConv": 786,
+      "controlRate": 0.11524334251606978,
+      "treatmentRate": 0.11768228776762989
+    },
+    {
+      "date": "2017-01-21",
+      "controlUsers": 6749,
+      "treatmentUsers": 6560,
+      "controlConv": 850,
+      "treatmentConv": 759,
+      "controlRate": 0.12594458438287154,
+      "treatmentRate": 0.11570121951219513
+    },
+    {
+      "date": "2017-01-22",
+      "controlUsers": 6596,
+      "treatmentUsers": 6669,
+      "controlConv": 786,
+      "treatmentConv": 787,
+      "controlRate": 0.11916312916919346,
+      "treatmentRate": 0.11800869695606538
+    },
+    {
+      "date": "2017-01-23",
+      "controlUsers": 6716,
+      "treatmentUsers": 6633,
+      "controlConv": 844,
+      "treatmentConv": 803,
+      "controlRate": 0.12567004169148302,
+      "treatmentRate": 0.12106135986733002
+    },
+    {
+      "date": "2017-01-24",
+      "controlUsers": 3754,
+      "treatmentUsers": 3681,
+      "controlConv": 443,
+      "treatmentConv": 448,
+      "controlRate": 0.11800745871070857,
+      "treatmentRate": 0.12170605813637599
+    }
+  ]
+}
